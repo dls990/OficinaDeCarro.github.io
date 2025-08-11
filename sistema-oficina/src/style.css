@@ -1,0 +1,82 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef;
+    color: #495057;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+.cliente-card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background-color: #f8f9fa;
+}
+
+.cliente-info h2 {
+    margin-top: 0;
+    color: #343a40;
+}
+
+.cliente-info p {
+    margin: 5px 0;
+}
+
+.servicos-historico {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed #ced4da;
+}
+
+.servicos-historico h3 {
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.servico-item {
+    border-left: 4px solid #28a745;
+    padding-left: 15px;
+    margin-bottom: 15px;
+}
+
+.servico-item h4 {
+    margin-top: 0;
+    color: #343a40;
+}
+
+.servico-item ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.servico-item li {
+    background-color: #e9ecef;
+    padding: 8px 12px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.total-servico {
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #007bff;
+    margin-top: 10px;
+}
